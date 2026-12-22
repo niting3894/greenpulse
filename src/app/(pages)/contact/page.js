@@ -235,6 +235,10 @@ export default function ContactPage() {
               >
                 {loading ? <Loader height="25" /> : "Send Message"}
               </button>
+              <p className="text-sm text-gray-600">
+                We usually respond within one working day. Your details are
+                used only to respond to your enquiry.
+              </p>
             </form>
 
             {/* Map */}
