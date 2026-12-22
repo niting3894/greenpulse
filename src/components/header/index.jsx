@@ -30,7 +30,7 @@ export default function Header() {
             <div className="flex items-center gap-2">
               <img
                 src="/assets/images/logo.png"
-                alt="Tracyle Logo"
+                alt="Green Pulse Solution"
                 className="w-[150px] h-auto"
               />
             </div>
