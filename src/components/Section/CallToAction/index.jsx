@@ -1,4 +1,5 @@
 import FadeUpSection from "../FadeUpSection";
+import Link from "next/link";
 
 export default function CallToAction() {
   return (
@@ -15,16 +16,12 @@ export default function CallToAction() {
               Get Started
             </h6>
             <h2 className="text-2xl sm:text-4xl md:text-7xl font-bold leading-snug mb-16">
-              Ready to Embrace Sustainability <br className="hidden sm:block" />{" "}
-              and Compliance Solution?
+              Ready to Build a Compliant, <br className="hidden sm:block" />{" "}
+              Traceable EPR System?
             </h2>
-            {/* <p className="text-sm sm:text-base text-[#E9E9E9] mb-8 sm:mb-10 px-2 sm:px-6 md:px-48">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-              tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-            </p> */}
-            <button className="bg-[#69cf3d] text-black font-semibold text-sm px-8 py-3 sm:py-4 rounded-lg hover:bg-[#2A4E1A] hover:text-white transition">
+            <Link href="/contact" className="inline-block bg-[#69cf3d] text-black font-semibold text-sm px-8 py-3 sm:py-4 rounded-lg hover:bg-[#2A4E1A] hover:text-white transition">
               Schedule a Free Consultation
-            </button>
+            </Link>
           </div>
         </div>
       </FadeUpSection>
