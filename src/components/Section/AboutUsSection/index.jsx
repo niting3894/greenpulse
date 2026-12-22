@@ -18,7 +18,7 @@ export default function AboutUsSection() {
           <div className="flex flex-col md:flex-row justify-between md:items-end gap-6 sm:gap-6 text-center md:text-left">
             <FadeUpSection>
               <h2 className="text-4xl sm:text-5xl md:text-6xl font-[500] text-gray-900 max-w-2xl mx-auto md:mx-0 w-full mb-5">
-                Your Partner in Responsible Compliance Solution
+                Your Partner in Responsible Compliance Solutions
               </h2>
 
               <p className="text-[#8D8D8D] text-[1rem] mx-auto md:mx-0 mb-2">
@@ -27,12 +27,12 @@ export default function AboutUsSection() {
                 enabling sustainable business practices across India.
                 Headquartered in Delhi, we specialize in <b className="text-gray-500">Extended Producer
                 Responsibility (EPR)</b> compliance for all major waste categories —
-                including <b className="text-gray-500">Battery Waste, E-Waste, Plastic Waste, Tyre Waste, and
-                Used Oil</b> — and provide end-to-end solutions that align with
+                including <b className="text-gray-500">EV &amp; Battery Waste, E-Waste, Plastic Waste, Tyre Waste, Used
+                Oil &amp; Lubricants, and Metals / Non-Ferrous EPR</b> — and provide end-to-end solutions that align with
                 regulatory frameworks and circular economy goals.
               </p>
               <p className="text-[#8D8D8D] text-[1rem] mx-auto md:mx-0 mb-2">
-                We offer integrated services as <b className="text-gray-500">reverse logistics, waste
+                We offer integrated services such as <b className="text-gray-500">reverse logistics, waste
                 disposal, ESG advisory, carbon credit services, and
                 environmental consent management.</b> Our mission is to simplify
                 sustainability for businesses by bridging the gap between
