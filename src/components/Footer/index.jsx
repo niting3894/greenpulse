@@ -27,7 +27,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto mb-28">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
           <h3 className="text-2xl md:text-[2.625rem] leading-[1em] font-[600] max-w-xl">
-            Subscribe Our Newsletter For More News and Info Update:
+            Subscribe to our newsletter for EPR updates
           </h3>
           <div className="flex flex-col sm:flex-row items-start sm:items-end gap-4 w-full max-w-xs">
             <div className="w-full">
@@ -55,26 +55,20 @@ export default function Footer() {
         <div className="space-y-4 max-w-sm">
           <Image
             src="/assets/images/footer-logo.png"
-            alt="Tracyle Logo"
+            alt="Green Pulse Solution"
             width={200}
             height={60}
             className="object-contain"
           />
           <div>
-            <h2 className="text-3xl mb-3">Let’s Build a Greener Today </h2>
+            <h2 className="text-3xl mb-3">Let’s Build a Greener Tomorrow </h2>
             <p className="text-[#E9E9E9] leading-relaxed">
               Whether you are a startup, MNC, or brand owner, we simplify
               compliance while accelerating your sustainability goals.
             </p>
           </div>
           <div className="flex space-x-6 text-xl">
-            <Link href="#" className="hover:text-[#69cf3d]">
-              <FaFacebookF />
-            </Link>
-            <Link href="#" className="hover:text-[#69cf3d]">
-              <FaTwitter />
-            </Link>
-            <Link href="#" className="hover:text-[#69cf3d]">
+            <Link href="https://www.linkedin.com/company/green-pulse-solution-pvt-ltd" target="_blank" rel="noopener noreferrer" aria-label="Green Pulse Solution on LinkedIn" className="hover:text-[#69cf3d]">
               <FaLinkedinIn />
             </Link>
           </div>
@@ -137,6 +131,9 @@ export default function Footer() {
               <li className="flex items-center gap-2">
                 <FaMapMarkerAlt className="text-lg" />
                 <p>Delhi NCR | PAN India Operations</p>
+              </li>
+              <li className="flex items-center gap-2">
+                <p>GSTIN: 07AALCG9139Q1ZO</p>
               </li>
             </ul>
           </div>
