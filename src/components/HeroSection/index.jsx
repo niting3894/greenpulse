@@ -24,13 +24,25 @@ export default function HeroSection() {
           <FadeUpSection>
             <div className="text-white w-full md:max-w-6xl">
               <h2 className="text-xs sm:text-base font-semibold uppercase mb-5 tracking-wider">
-                Welcome to Green Pulse Solution The Heart of Sustainability,
+                Green Pulse Solution — EPR &amp; Circular Economy Advisor, India
               </h2>
-              <h1 className="text-3xl sm:text-5xl md:text-[4rem] font-bold leading-[1.40] md:leading-[1.15] mb-0">
-                Empowering businesses with end-to-end
-                <br className="hidden md:block" />
-                waste and compliance solutions.
+              <h1 className="text-3xl sm:text-5xl md:text-[4rem] font-bold leading-[1.40] md:leading-[1.15] mb-6">
+                Engineering Circular Compliance for a Greener Future
               </h1>
+              <p className="text-base sm:text-lg leading-relaxed mb-4 max-w-3xl mx-auto md:mx-0">
+                Green Pulse Solution helps producers, importers and brand owners build compliant, cost-efficient and traceable EPR systems in India — across electronics, EV and batteries, tyres, lubricants and metals.
+              </p>
+              <p className="text-sm sm:text-base leading-relaxed mb-8 max-w-3xl mx-auto md:mx-0 text-[#E9E9E9]">
+                From CPCB registration and target planning to registered recyclers, documentation and audit-ready returns, we connect your obligation to real material flow.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <Link href="/contact" className="inline-block bg-[#69cf3d] hover:bg-[#2A4E1A] hover:text-white text-black font-semibold py-4 px-8 text-sm rounded shadow transition duration-200">
+                  Schedule a Free Consultation
+                </Link>
+                <Link href="/services" className="inline-block border border-white text-white hover:bg-white hover:text-black font-semibold py-4 px-8 text-sm rounded shadow transition duration-200">
+                  Explore EPR Services
+                </Link>
+              </div>
             </div>
           </FadeUpSection>
 
