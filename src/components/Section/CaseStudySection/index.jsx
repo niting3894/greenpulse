@@ -24,7 +24,7 @@ export default function CaseStudySection() {
             <li>Risk of CPCB penalties due to delayed registration and plan approval.</li>
           </ul>
 
-          <p><strong className="text-gray-500">Our Approach:</strong> Green Pulse Solutions provided a dual-framework strategy tailored to both battery and e-waste compliance:</p>
+          <p><strong className="text-gray-500">Our Approach:</strong> Green Pulse Solution provided a dual-framework strategy tailored to both battery and e-waste compliance:</p>
           <ol className="list-decimal list-inside space-y-4">
             <li>
               <strong className="text-gray-500">Inventory Assessment & Forecasting</strong>
