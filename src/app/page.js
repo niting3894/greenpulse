@@ -4,6 +4,7 @@ import HeroSection from "@/components/HeroSection";
 import AboutUsSection from "@/components/Section/AboutUsSection";
 import BlogSection from "@/components/Section/BlogSection";
 import CallToAction from "@/components/Section/CallToAction";
+import FounderSection from "@/components/Section/FounderSection";
 import InnovationSection from "@/components/Section/InnovationSection";
 import ProcessSection from "@/components/Section/ProcessSection";
 import ServicesSection from "@/components/Section/ServicesSection";
@@ -17,6 +18,7 @@ export default function Home() {
         <Header />
         <HeroSection />
         <AboutUsSection />
+        <FounderSection />
         <ServicesSection />
         <ProcessSection />
         <InnovationSection />
