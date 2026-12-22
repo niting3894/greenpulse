@@ -47,9 +47,11 @@ export default function ServicesSection() {
                 [
                   "E-Waste",
                   "Plastic Waste",
-                  "Battery Waste",
+                  "EV & Battery Waste",
                   "Tyre Waste",
-                  "Used Oil & Hazardous Waste",
+                  "Used Oil & Lubricants",
+                  "Metals / Non-Ferrous EPR",
+                  "Hazardous Waste",
                 ],
                 "Our services include:",
                 [
